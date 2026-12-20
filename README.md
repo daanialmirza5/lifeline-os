@@ -1,5 +1,7 @@
 # Lifeline OS
 
+[![CI](https://github.com/daanialmirza5/lifeline-os/actions/workflows/ci.yml/badge.svg)](https://github.com/daanialmirza5/lifeline-os/actions/workflows/ci.yml)
+
 ### The intelligent continuity layer for healthcare.
 
 > **Research / Demonstration Prototype — Not a Medical Device.** All data
